@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://datajoints.com/sitemap.xml
+Sitemap: https://datahinges.com/sitemap.xml
